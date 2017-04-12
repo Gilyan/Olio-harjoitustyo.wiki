@@ -4,21 +4,27 @@ Jokainen päivittää tänne omat tekemisensä
 
 | Mitä tehty | Milloin tehty | Paljonko meni aikaa | 
 |:--|:--|:--|
-| Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2h |
-| GitHubiin yhteinen projektipohja + TODO | 6.3.2017 | 1h |
-|  | YHTEENSÄ | 1h |
+| Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2 h |
+| GitHubiin yhteinen projektipohja + TODO | 6.3.2017 | 1 h |
+| Grideillä tehty valikot + pohja. Nappeja joka paikkaan. | 27.3.2017 | 4 h |
+| Nappeihin toimintoja + ikkunoita lisää peleille. | 29.3.2017 | 4 h |
+| Pääikkunat grideistä pois, stackpanelit tilalle. | 3.4.2017 | 4 h |
+| Napeista huomiovärit pois. | 5.4.2017 | 4 h |
+| Olion tallennus ja lautaus tehty, vaatii säätöä. | 10.4.2017 | 4 h |
+| Projektin palautuksen säätöä ja Gitin korjailua | 12.4.2017 | 5 h |
+|  | YHTEENSÄ | 28 h |
 
 ## Kioto
 
 | Mitä tehty | Milloin tehty | Paljonko meni aikaa | 
 |:--|:--|:--|
-| Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2h |
-|  | YHTEENSÄ | 1h |
+| Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2 h |
+|  | YHTEENSÄ | x h |
 
 ## Joona
 
 | Mitä tehty | Milloin tehty | Paljonko meni aikaa | 
 |:--|:--|:--|
-| Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2h |
-| Joona | Kevyt projektirunko Visual Studiolla | 6.3.2017 | 1,5h |
-|  | YHTEENSÄ | 1h |
+| Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2 h |
+| Joona | Kevyt projektirunko Visual Studiolla | 6.3.2017 | 1,5 h |
+|  | YHTEENSÄ | x h |
