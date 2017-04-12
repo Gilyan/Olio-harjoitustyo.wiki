@@ -67,11 +67,11 @@ Kun pelaaja lopettaa pelin, tilanne tallentuu. Peliä voi jatkaa myöhemmin.
 
 | Kuka tekee | Mitä tekee | Milloin oltava valmis | Aika-arvio |
 |:--|:--|:--|:--|
-Kaikki	Harjoitustyösuunnitelma loppuun + palautettava	22.2.2017	2h
-Kioto	Olioista alustavia graafisia suunnitelmia	6.3.2017	-
-Minttu	GitHubiin yhteinen projekti	6.3.2017	-
-Joona	Kevyt projektirunko Visual Studiolla	6.3.2017	1,5h
-Kaikki	Harjoitustyön esittely	26.4.2017	15 min
+| Kaikki | Harjoitustyösuunnitelma loppuun + palautettava | 22.2.2017 | 2h |
+| Kioto | Olioista alustavia graafisia suunnitelmia | 6.3.2017 | - |
+| Minttu | GitHubiin yhteinen projekti | 6.3.2017 | - |
+| Joona | Kevyt projektirunko Visual Studiolla | 6.3.2017 | 1,5h |
+| Kaikki | Harjoitustyön esittely | 26.4.2017 | 15 min |
 
 ## Näyttösuunnitelmat
 
