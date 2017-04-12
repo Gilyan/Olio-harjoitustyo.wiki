@@ -11,7 +11,7 @@ Jokainen päivittää tänne omat tekemisensä
 | Pääikkunat grideistä pois, stackpanelit tilalle. | 3.4.2017 | 4 h |
 | Napeista huomiovärit pois. | 5.4.2017 | 4 h |
 | Olion tallennus ja lautaus tehty, vaatii säätöä. | 10.4.2017 | 4 h |
-| Projektin palautuksen säätöä ja Gitin korjailua. | 12.4.2017 | 5 h |
+| Projektin palautuksen säätöä ja Gitin korjailua. Tallennus ja lataus varmistettu toimivan oikein. Mittarit korjattu kuntoon. | 12.4.2017 | 5 h |
 |  | YHTEENSÄ | 28 h |
 
 ## Kioto
