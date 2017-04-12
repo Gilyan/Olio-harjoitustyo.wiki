@@ -2,19 +2,19 @@
 
 Tekijät: Minttu Mäkäläinen, Kioto Hiirola, Joona Hautamäki
 
-Harjoitustyön kriteerit
+## Tietoa tekijöistä
 
-Tietoa tekijöistä
-
-Minttu Mäkäläinen
+### Minttu Mäkäläinen
 
 GitHub: Gilyan
 Harjoitustyön pomo, joka piiskaa muut ruotuun, valvoo aikataulua ja tekee pääasiallisen kirjoitustyön. Hyvä organisoimaan, järjestelmällinen, kielinatsi.
-Kioto Hiirola
+
+### Kioto Hiirola
 
 GitHub: lintupien
 Luova, taiteellinen persoona. Itsestäänselvästi valittu harjoitustyön MockUpin tekijäksi sekä kuvittajaksi. Ideoija, unelmoija, ei pysy itsestään aikataulussa.
-Joona Hautamäki
+
+### Joona Hautamäki
 
 GitHub: K1647
 Koodarityömies. Ruskea, karvainen apina jolle tungetaan oven ali mikrolättyjä ja kokispulloja. Pyrkii ottamaan vastuun koodin yhteensopivuudesta.
