@@ -35,4 +35,10 @@ Jokainen päivittää tänne omat tekemisensä
 |:--|:--|:-:|
 | Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2 h |
 | Joona | Kevyt projektirunko Visual Studiolla | 6.3.2017 | 1,5 h |
-|  | YHTEENSÄ | x h |
+| Grideillä tehty valikot + pelille pohja. Nappeja joka paikkaan. | 27.3.2017 | 4 h |
+| Nappeihin toimintoja + ikkunoita lisää peleille ja muulle sälälle. | 29.3.2017 | 3 h |
+| Gridit poistettu, stackpanelit tilalle. | 3.4.2017 | 4 h |
+| Napeista hiiren huomiovärit pois. | 5.4.2017 | 3 h |
+| Kivipaperisakset peli valmis ja pistelogiikka kesken | 10.4.2017 | 4 h |
+| Projektin palautuksen säätöä. Pallo peli 98% valmiiksi. | 12.4.2017 | 5 h |
+|  | YHTEENSÄ | 26,5 h |
