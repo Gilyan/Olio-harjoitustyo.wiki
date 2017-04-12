@@ -33,19 +33,20 @@ Toteutus Microsoft Visual Studiolla
 
 ## Toteutettavat ominaisuudet
 
-Aloita uusi peli
-Jatka edellistä peliä
-Asetukset
-Vaihda olion nimeä
-Poista olio
-Lopeta (tallentaa samalla pelin)
-Pese olio
-Silitä oliota
-Pelaa olion kanssa
-Kivi/paperi/sakset
-Heitä palloa (drag & drop)
-Ruoki oliota
-Rakennekaavio
+* Aloita uusi peli
+* Jatka edellistä peliä
+* Asetukset
+* Vaihda olion nimeä
+* Poista olio
+* Lopeta (tallentaa samalla pelin)
+* Pese olio
+* Silitä oliota
+* Pelaa olion kanssa
+* Kivi/paperi/sakset
+* Heitä palloa (drag & drop)
+* Ruoki oliota
+
+## Rakennekaavio
 
 Alla olevasta kuvasta näkee alustavan UML-kaavion.
 
