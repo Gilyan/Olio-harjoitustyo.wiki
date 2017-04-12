@@ -74,3 +74,7 @@ Joona	Kevyt projektirunko Visual Studiolla	6.3.2017	1,5h
 Kaikki	Harjoitustyön esittely	26.4.2017	15 min
 
 ## Näyttösuunnitelmat
+
+![kuva 1](https://github.com/Gilyan/Olio-harjoitustyo/blob/master/oliogotchi1.jpg)
+![kuva 2](https://github.com/Gilyan/Olio-harjoitustyo/blob/master/oliogotchi2.jpg)
+![kuva 3](https://github.com/Gilyan/Olio-harjoitustyo/blob/master/oliogotchi3.jpg)
