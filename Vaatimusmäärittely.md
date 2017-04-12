@@ -49,7 +49,7 @@ Rakennekaavio
 
 Alla olevasta kuvasta näkee alustavan UML-kaavion.
 
-
+![UML](https://github.com/Gilyan/Olio-harjoitustyo/blob/master/OliogotchiUML.JPG)
 
 Pelaajalla on ensin alkuolio.
 Oliota voi ruokkia joko lihalla tai kasviksilla.
