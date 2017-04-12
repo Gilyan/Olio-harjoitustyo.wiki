@@ -19,6 +19,14 @@ Jokainen päivittää tänne omat tekemisensä
 | Mitä tehty | Milloin tehty | Paljonko meni aikaa | 
 |:--|:--|:--|
 | Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2 h |
+| Ötököille kuvia | 27.3.2017 | 4 h |
+| Taustoja | 29.3.2017 | 4 h |
+| Nappeja plus muita pikkugrafiikoita | 3.4.2017 | 4 h |
+| Animaatiokoodausta | 5.4.2017 | 4 h |
+| Vaihdettu DoubleAnimation/TranslateTransform spämmäyksestä Storyboardiin animaation osalta | 9.4.2017 | 2 h |
+| Ötökän kuvat muutettu spritesheetiksi. | 10.4.2017 | 1 h |
+| Testattu eri animaatiotapoja, paljon ylimääräistä siirretty varuilta Animation.cs tiedostoon. | 10.4.2017 | 6 h |
+| Uusia erroreita löydetty. Animaatio ei toimi oletetulla tavalla... | 12.4.2017 | 5 h |
 |  | YHTEENSÄ | x h |
 
 ## Joona
