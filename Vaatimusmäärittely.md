@@ -27,9 +27,9 @@ Nuoriso ja kaikki lapsenmieliset.
 
 ## Käyttöympäristö ja käytetyt teknologiat
 
-C# -kielellä tehty harjoitustyö
-WPF-sovellus
-Toteutus Microsoft Visual Studiolla
+- C# -kielellä tehty harjoitustyö
+- WPF-sovellus
+- Toteutus Microsoft Visual Studiolla
 
 ## Toteutettavat ominaisuudet
 
