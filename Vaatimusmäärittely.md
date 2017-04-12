@@ -1,37 +1,37 @@
 # Olio-ohjelmointikurssin harjoitustyösuunnitelma
 
-Tekijät: Minttu Mäkäläinen, Kioto Hiirola, Joona Hautamäki
-
 ## Tietoa tekijöistä
 
-### Minttu Mäkäläinen
+#### Minttu Mäkäläinen
 
 GitHub: Gilyan
 Harjoitustyön pomo, joka piiskaa muut ruotuun, valvoo aikataulua ja tekee pääasiallisen kirjoitustyön. Hyvä organisoimaan, järjestelmällinen, kielinatsi.
 
-### Kioto Hiirola
+#### Kioto Hiirola
 
 GitHub: lintupien
 Luova, taiteellinen persoona. Itsestäänselvästi valittu harjoitustyön MockUpin tekijäksi sekä kuvittajaksi. Ideoija, unelmoija, ei pysy itsestään aikataulussa.
 
-### Joona Hautamäki
+#### Joona Hautamäki
 
 GitHub: K1647
 Koodarityömies. Ruskea, karvainen apina jolle tungetaan oven ali mikrolättyjä ja kokispulloja. Pyrkii ottamaan vastuun koodin yhteensopivuudesta.
-Sovelluksen yleiskuvaus
+
+## Sovelluksen yleiskuvaus
 
 Tiimi päätti harjoitustyön aiheeksi tamagotchi-tyylisen lemmikkisovelluksen (työnimi Oliogotchi). Kun sovelluksen avaa, pelaaja saa haudottavan munan. Munasta kuoriutuu vähän ajan päästä lemmikki, jolle voi antaa haluamansa nimen. Lemmikkiä voi ruokkia, pestä ja leikkiä sen kanssa. Kun lemmikkiä on hoidettu tarpeeksi hyvin, se kehittyy seuraavalle tasolle (erilaisia vaihtoehtoja esim. 3), riippuen ruokintatavasta (lihansyöjä, kasvissyöjä, sekasyöjä). Lemmikki voi vielä kehittyä kolmannelle tasolle. Sitten lemmikki lopulta kuolee. Lemmikki voi myös kuolla aikaisemmin, mikäli sitä hoidetaan huonosti.
 
-Kenelle sovellus on suunnattu, kohdeyleisö
+## Kenelle sovellus on suunnattu, kohdeyleisö
 
 Nuoriso ja kaikki lapsenmieliset.
 
-Käyttöympäristö ja käytetyt teknologiat
+## Käyttöympäristö ja käytetyt teknologiat
 
 C# -kielellä tehty harjoitustyö
 WPF-sovellus
 Toteutus Microsoft Visual Studiolla
-Toteutettavat ominaisuudet
+
+## Toteutettavat ominaisuudet
 
 Aloita uusi peli
 Jatka edellistä peliä
