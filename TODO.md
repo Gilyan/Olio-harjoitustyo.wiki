@@ -3,7 +3,7 @@ Jokainen päivittää tänne omat tekemisensä
 ## Minttu
 
 | Mitä tehty | Milloin tehty | Paljonko meni aikaa | 
-|:--|:--|:--|
+|:--|:--|:-:|
 | Harjoitustyösuunnitelma loppuun + palautus. | 22.2.2017 | 2 h |
 | GitHubiin yhteinen projektipohja + TODO tehty. | 6.3.2017 | 1 h |
 | Grideillä tehty valikot + pelille pohja. Nappeja joka paikkaan. | 27.3.2017 | 4 h |
@@ -17,7 +17,7 @@ Jokainen päivittää tänne omat tekemisensä
 ## Kioto
 
 | Mitä tehty | Milloin tehty | Paljonko meni aikaa | 
-|:--|:--|:--|
+|:--|:--|:-:|
 | Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2 h |
 | Ötököille kuvia | 27.3.2017 | 4 h |
 | Taustoja | 29.3.2017 | 4 h |
@@ -32,7 +32,7 @@ Jokainen päivittää tänne omat tekemisensä
 ## Joona
 
 | Mitä tehty | Milloin tehty | Paljonko meni aikaa | 
-|:--|:--|:--|
+|:--|:--|:-:|
 | Harjoitustyösuunnitelma loppuun + palautus | 22.2.2017 | 2 h |
 | Joona | Kevyt projektirunko Visual Studiolla | 6.3.2017 | 1,5 h |
 |  | YHTEENSÄ | x h |
