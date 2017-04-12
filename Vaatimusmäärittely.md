@@ -60,7 +60,9 @@ Olio on kehittyneen muodon mukaisessa ympäristössä (esim. vuoristo, meri, met
 Olion kanssa voi pelata jotain pientä peliä (esim. kivi/sakset/paperi).
 Oliota voi (pitää) putsata, ettei se ole liian likainen (likaisuus laskee onnettomuusastetta).
 Kun pelaaja lopettaa pelin, tilanne tallentuu. Peliä voi jatkaa myöhemmin.
-Työnjako
+
+
+## Työnjako
 
 | Kuka tekee | Mitä tekee | Milloin oltava valmis | Aika-arvio |
 |:--|:--|:--|:--|
