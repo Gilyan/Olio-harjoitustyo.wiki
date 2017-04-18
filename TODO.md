@@ -13,7 +13,7 @@ Jokainen päivittää tänne omat tekemisensä
 | Olion tallennus ja lataus tehty, vaatii säätöä. | 10.4.2017 | 4 h |
 | Projektin palautuksen säätöä ja Gitin korjailua. Tallennus ja lataus varmistettu - toimivat oikein. Olion elämämittarit korjattu kuntoon. | 12.4.2017 | 5 h |
 | Latauksen hienosäätöä (timerin stoppaus lisätty ja arvoja alustettu). Raportti aloitettu. | 18.4.2017 | 2 h |
-|  | YHTEENSÄ | 28 h |
+|  | YHTEENSÄ | 30 h |
 
 ## Kioto
 
