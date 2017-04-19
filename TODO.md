@@ -44,4 +44,5 @@ Jokainen päivittää tänne omat tekemisensä
 | Kivipaperisakset-pelin paranttelua ja pallo-pallopelin | 10.4.2017 | 4 h |
 | Projektin palautuksen säätöä. Pallo peli 98% valmiiksi eli törmäyskäsittelijä lisätty ja olio liikkuu semi randomisti pelissä. | 12.4.2017 | 5 h |
 | Kivipaperisakset-pelin pisteet siirtyy oliolle halutusti, elämismekaniikkaa paranneltu | 18.4.2017 | 4 h |
-|  | YHTEENSÄ | 30,5 h |
+| Raportin kirjoittamista, pisteiden siirtymis ominaisuutta korjattu ja hienosäätöä pallopeliin. | 19.4.2017 | 5 h |
+|  | YHTEENSÄ | 35,5 h |
