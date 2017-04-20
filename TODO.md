@@ -14,7 +14,8 @@ Jokainen päivittää tänne omat tekemisensä
 | Projektin palautuksen säätöä ja Gitin korjailua. Tallennus ja lataus varmistettu - toimivat oikein. Olion elämämittarit korjattu kuntoon. | 12.4.2017 | 5 h |
 | Latauksen hienosäätöä (timerin stoppaus lisätty ja arvoja alustettu). Raportti aloitettu. | 18.4.2017 | 2 h |
 | Tekstien hienosäätöä, yleisiä korjauksia tehty. Raporttia kirjoitettu. Äänet lisätty peliin. | 19.4.2017 | 5 h |
-|  | YHTEENSÄ | 35 h |
+| Joonan raporttiosuus integroitu pääraporttiin onnistuneesti. Muokattu asetussivusta ohjesivu. | 20.4.2017 | 2,5 h |
+|  | YHTEENSÄ | 37,5 h |
 
 ## Kioto
 
