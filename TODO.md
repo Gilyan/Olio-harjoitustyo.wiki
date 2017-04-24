@@ -54,5 +54,5 @@ Jokainen päivittää tänne omat tekemisensä
 | Kivipaperisakset-pelin pisteet siirtyy oliolle halutusti, elämismekaniikkaa paranneltu | 18.4.2017 | 4 h |
 | Raportin kirjoittamista, pisteiden siirtymis ominaisuutta korjattu ja hienosäätöä pallopeliin. | 19.4.2017 | 5 h |
 | Pallopelin muuttaminen A ja D liikuttavaksi ja pallon drag-and-drop pois | 20.4.2017 | 4 h |
-| Pistelaskurit peleille, pisteytys pallopelille, koodin kommentointia | 24.4.2017 | 5 h |
+| Pistelaskurit peleille, pisteytys pallopelille, koodin kommentointia ja koodin siistimistä | 24.4.2017 | 5 h |
 |  | YHTEENSÄ | 44,5 h |
