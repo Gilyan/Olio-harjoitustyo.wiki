@@ -15,7 +15,8 @@ Jokainen päivittää tänne omat tekemisensä
 | Latauksen hienosäätöä (timerin stoppaus lisätty ja arvoja alustettu). Raportti aloitettu. | 18.4.2017 | 2 h |
 | Tekstien hienosäätöä, yleisiä korjauksia tehty. Raporttia kirjoitettu. Äänet lisätty peliin. | 19.4.2017 | 5 h |
 | Joonan raporttiosuus integroitu pääraporttiin onnistuneesti. Muokattu asetussivusta ohjesivu. Lisää ääniä, korjailtu tekstejä. | 20.4.2017 | 4 h |
-|  | YHTEENSÄ | 39 h |
+| Lisää ääniä, korjailtu tekstejä. Heli käytetty testaamassa peliä -> korjauksia palautteen perusteella. | 24.4.2017 | 3 h |
+|  | YHTEENSÄ | 42 h |
 
 ## Kioto
 
