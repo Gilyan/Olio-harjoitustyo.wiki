@@ -30,7 +30,13 @@ Jokainen päivittää tänne omat tekemisensä
 | Ötökän kuvat muutettu spritesheetiksi. | 10.4.2017 | 1 h |
 | Testattu eri animaatiotapoja, paljon ylimääräistä siirretty varuilta Animation.cs tiedostoon. | 10.4.2017 | 6 h |
 | Uusia erroreita löydetty. Animaatio ei toimi oletetulla tavalla... | 12.4.2017 | 5 h |
-|  | YHTEENSÄ | x h |
+| Olio-luokka kapseloitu, tehty metodeja | 18.4.2017 | 3 h | 35
+| Kokeiltu uuden ikkunan luomista Evolve-metodille | 19.4.2017 | 2 h |
+| Luovuttu edellisestä, tutkittu ViewTree- ja ControlTemplaten hyödyllisyyttä Evolven kanssa | 20.4.2017 | 3 h |
+| Kirjoitettu c# kontrolleja animaatiolle | 21.4.2017 | 2 h | 
+| Saatu Evolve toimimaan yksinään käyttämällä c# puolella kahta Storyboard-tyypin oliota, kirjoitettu xaml valmiiksi lihansyöjälle ja kasvinsyöjälle | 23.4.2017 | 5 h | 
+| Mergetty Evolve-toiminta masteriin, korjattu bugeja. Kirjoitettu pari metodia GameView.xaml.cs tiedostoon. Nostettu pari Issueta Helin vinkkien perusteella | 24.4.2017 | 5 h |
+|  | YHTEENSÄ | 52 h |
 
 ## Joona
 
