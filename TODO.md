@@ -16,7 +16,8 @@ Jokainen päivittää tänne omat tekemisensä
 | Tekstien hienosäätöä, yleisiä korjauksia tehty. Raporttia kirjoitettu. Äänet lisätty peliin. | 19.4.2017 | 5 h |
 | Joonan raporttiosuus integroitu pääraporttiin onnistuneesti. Muokattu asetussivusta ohjesivu. Lisää ääniä, korjailtu tekstejä. | 20.4.2017 | 4 h |
 | Lisää ääniä, korjailtu tekstejä. Heli käytetty testaamassa peliä -> korjauksia palautteen perusteella. Testailua | 24.4.2017 | 5 h |
-|  | YHTEENSÄ | 44 h |
+| Raportti tehty loppuun. Testautettu peliä kavereilla. | 25.4.2017 | 4 h |
+|  | YHTEENSÄ | 48 h |
 
 ## Kioto
 
