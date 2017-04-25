@@ -56,4 +56,5 @@ Jokainen päivittää tänne omat tekemisensä
 | Raportin kirjoittamista, pisteiden siirtymis ominaisuutta korjattu ja hienosäätöä pallopeliin. | 19.4.2017 | 5 h |
 | Pallopelin muuttaminen A ja D liikuttavaksi ja pallon drag-and-drop pois | 20.4.2017 | 4 h |
 | Pistelaskurit peleille, pisteytys pallopelille, koodin kommentointia ja koodin siistimistä | 24.4.2017 | 5 h |
-|  | YHTEENSÄ | 44,5 h |
+| Raportti tehty loppuun. Koodin pientä parantelua ja testaamista. | 25.4.2017 | 2,5 h |
+|  | YHTEENSÄ | 47 h |
