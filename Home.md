@@ -11,3 +11,5 @@ Alla olevista linkeistä pääsee katselemaan harjoitustyön eri osa-alueita.
 [Esitelmä ja kuvakaappauksia](https://github.com/Gilyan/Olio-harjoitustyo/tree/master/Esitelma)
 
 [Valmis sovellus (ladattava zip-paketti)](https://github.com/Gilyan/Olio-harjoitustyo/blob/master/Ladattava%20sovellus/Oliogotchi.zip)
+
+[Itse koodisivusto](https://github.com/Gilyan/Olio-harjoitustyo/tree/master/Oliogotchi/Oliogotchi)
