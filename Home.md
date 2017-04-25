@@ -1,4 +1,4 @@
-# Oliogotchin Wiki-sivusto
+# Oliogotchi
 
 Alla olevista linkeistä pääsee katselemaan harjoitustyön eri osa-alueita.
 
