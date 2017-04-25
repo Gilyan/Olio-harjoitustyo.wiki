@@ -1,1 +1,5 @@
-Welcome to the Olio-harjoitustyo wiki!
+# Oliogotchin Wiki-sivusto
+
+[Vaatimusmäärittely](https://github.com/Gilyan/Olio-harjoitustyo/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+
+[Tuntikirjanpito](https://github.com/Gilyan/Olio-harjoitustyo/wiki/TODO)
